@@ -1,0 +1,11 @@
+# Bundle layer: one row, the threshold comes from Config so the number is visible (and
+# editable) in the profile patch instead of being buried in the code. `index.js` keeps the
+# same value as the default for a profile that mounts the row without config.
+- insert:
+    - id: autocompact
+      name: 'dsh-autocompact'
+      config:
+        thresholdTokens: 400000
+        tailTokens: 100000
+        growthTokens: 50000
+        settleDelayMs: 1000

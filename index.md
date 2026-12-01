@@ -26,6 +26,11 @@ duplicated here.
   процессов по CPU, памяти и блочному I/O; Host читает `node_exporter` на loopback, при его
   отказе — `/proc`, рейтинг считает по запросу страницы (`?procs=1`); 12.11.
 
+- [autocompact](wiki/plugins/autocompact.md) — жёсткий потолок контекста в абсолютных токенах
+  (`thresholdTokens`, по умолчанию 400 000) для всех сессий процесса: на простое — встроенная
+  команда `/compact`, внутри хода — тот же движок `compaction.compactRegion` с сохранённым хвостом;
+  в веб-профиле движок изолирован в пресете, поэтому там работает только путь на простое; 01.12.
+
 ## DSH mechanics
 
 - [Composer dock slot](wiki/harness/composer-dock.md) — `conversation.composer.dock`: the list of
