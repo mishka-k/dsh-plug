@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Host metrics",
+    "description": "CPU, memory, root filesystem and load of the machine running DSH, read from node_exporter, as a row in the sidebar's panel list."
+  }
+}
