@@ -12,6 +12,7 @@ then shows up in Settings → Plugins next to the shipped ones.
 | [mcp-manager](plugins/mcp-manager/) | Add, edit, test, enable and remove MCP servers from Settings, without editing the profile patch |
 | [web-search-account](plugins/web-search-account/) | Web search on the signed-in DeepSeek account token, whatever model the session runs |
 | [subagent-routes](plugins/subagent-routes/) | Provider and model choice for Subagents in every session, with a route page grouped by provider |
+| [host-metrics](plugins/host-metrics/) | CPU, memory and root filesystem of the machine running DSH, as a live row in the left sidebar's panel list, with a page that ranks the top processes by CPU, memory and disk I/O |
 
 ## Install
 

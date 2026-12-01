@@ -21,6 +21,11 @@ duplicated here.
   политика выдаётся любой сессии, вкладка группирует маршруты по провайдеру; усилие живёт отдельно,
   в строке инструмента; 29.10.
 
+- [host-metrics](wiki/plugins/host-metrics.md) — CPU, память, корневой диск машины с DSH живой
+  строкой в списке панелей левого сайдбара (`sidebar.panellist`) и страницей в `main` с рейтингом
+  процессов по CPU, памяти и блочному I/O; Host читает `node_exporter` на loopback, при его
+  отказе — `/proc`, рейтинг считает по запросу страницы (`?procs=1`); 12.11.
+
 ## DSH mechanics
 
 - [Composer dock slot](wiki/harness/composer-dock.md) — `conversation.composer.dock`: the list of
