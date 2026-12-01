@@ -78,17 +78,17 @@ TUI, headless, sdk-minimal. В веб-приложении (deepseek desktop и 
 
 ## Установка
 
-Из корня этого репозитория, в профиле приложения:
+В профиле приложения — через `plugin_manager`: он и ставит пакет, и вписывает бандл в
+`dsh.profile.bundles`, откуда берётся patch-слой плагина.
 
 ```
 plugin_manager install_bundle target=/absolute/path/to/dsh-plug/plugins/autocompact
 ```
 
-В профиле без приложения (TUI, headless) ту же папку можно подключить CLI:
-
-```sh
-dsh plugin --profile <имя> add /absolute/path/to/dsh-plug/plugins/autocompact
-```
+Профиль, который ведут руками (TUI, headless), требует обоих шагов: `dsh plugin --profile <имя>
+add /absolute/path/to/dsh-plug/plugins/autocompact` ставит пакет в `package.json`, но строку
+`dsh-autocompact` в `dsh.profile.bundles` надо добавить самому — дерево профиля собирается только
+из бандлов, и без этой строки patch-слой плагина не подхватится.
 
 Набор плагинов фиксируется при старте процесса: уже запущенное приложение подхватит строку только
 после перезапуска (или перещёлкивания строки в Settings → Plugins).
