@@ -13,6 +13,7 @@ then shows up in Settings → Plugins next to the shipped ones.
 | [web-search-account](plugins/web-search-account/) | Web search on the signed-in DeepSeek account token, whatever model the session runs |
 | [subagent-routes](plugins/subagent-routes/) | Provider and model choice for Subagents in every session, with a route page grouped by provider |
 | [host-metrics](plugins/host-metrics/) | CPU, memory and root filesystem of the machine running DSH, as a live row in the left sidebar's panel list, with a page that ranks the top processes by CPU, memory and disk I/O |
+| [dsh-sessions](plugins/dsh-sessions/) | MCP server for another agent platform: search, create and write live DSH sessions, which the operator then sees and can continue in the Web GUI |
 | [autocompact](plugins/autocompact/) | Hard context ceiling: forced compaction at an absolute token pressure in every session of the process, through the built-in `/compact` command when the agent is idle and the same engine mid-turn |
 
 ## Install

@@ -1,0 +1,38 @@
+{
+  "name": "dsh-sessions",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for other agent platforms: search, create and write live DeepSeek Harness sessions, which the operator then sees in the DSH Web GUI.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "examples/*.py"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "mcp",
+    "sessions",
+    "agent-bridge"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
