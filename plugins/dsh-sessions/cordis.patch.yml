@@ -1,0 +1,8 @@
+# Bundle layer: one plugin row. The empty config means the defaults: mount under
+# /plugin/dsh-sessions/mcp, the local Web API on 127.0.0.1:3080, $DSH_HOME/sessions,
+# the process working directory and the workspace-write permission preset.
+# Override a field in ~/.dsh/profiles/<profile>/cordis.patch.yml by targeting this id.
+- insert:
+    - id: dsh-sessions
+      name: 'dsh-sessions'
+      config: {}

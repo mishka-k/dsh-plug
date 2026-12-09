@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sessions MCP bridge",
+    "description": "MCP server for another agent platform: search, create and write live DSH sessions, which the operator then sees in the Web GUI."
+  }
+}

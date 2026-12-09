@@ -31,6 +31,10 @@ duplicated here.
   команда `/compact`, внутри хода — тот же движок `compaction.compactRegion` с сохранённым хвостом;
   в веб-профиле движок изолирован в пресете, поэтому там работает только путь на простое; 01.12.
 
+- [dsh-sessions](wiki/plugins/dsh-sessions.md) — MCP-сервер для чужой агентской платформы: поиск,
+  создание и отправка сообщений в живые сессии DSH через Remote API процесса, журналы читает с
+  диска; сессии видны владельцу в веб-интерфейсе; 09.12. 
+
 ## DSH mechanics
 
 - [Composer dock slot](wiki/harness/composer-dock.md) — `conversation.composer.dock`: the list of
